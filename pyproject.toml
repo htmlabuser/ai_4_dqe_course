@@ -1,0 +1,14 @@
+[project]
+name = "ai-4-dqe-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "nbconvert>=7.17.0",
+    "ollama>=0.6.1",
+    "pandas>=3.0.1",
+    "scikit-learn>=1.8.0",
+    "tiktoken>=0.12.0",
+]

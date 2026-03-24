@@ -1,1 +1,1 @@
-# ai_4_dqe_course
+AI 4 DQE course
